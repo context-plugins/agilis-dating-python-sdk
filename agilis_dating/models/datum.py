@@ -1,0 +1,44 @@
+from __future__ import annotations
+
+from typing import Any
+
+from typing_extensions import NotRequired, TypedDict
+
+from ..core import UNSET, Optional, SdkBaseModel
+
+
+class Datum(SdkBaseModel):
+    id: Optional[str] = UNSET
+    url: Optional[str] = UNSET
+    description: Optional[str] = UNSET
+    enabled_events: Optional[list[str]] = UNSET
+    status: Optional[str] = UNSET
+    livemode: Optional[bool] = UNSET
+    created: Optional[str] = UNSET
+    last_success_at: Optional[str] = UNSET
+    failing_since: Optional[Any] = UNSET
+    """Can be null."""
+
+    disabled_by: Optional[Any] = UNSET
+    """Can be null."""
+
+    disabled_reason: Optional[Any] = UNSET
+    """Can be null."""
+
+    previous_secret_expires_at: Optional[Any] = UNSET
+    """Can be null."""
+
+
+class DatumDict(TypedDict):
+    id: NotRequired[str]
+    url: NotRequired[str]
+    description: NotRequired[str]
+    enabled_events: NotRequired[list[str]]
+    status: NotRequired[str]
+    livemode: NotRequired[bool]
+    created: NotRequired[str]
+    last_success_at: NotRequired[str]
+    failing_since: NotRequired[Any]
+    disabled_by: NotRequired[Any]
+    disabled_reason: NotRequired[Any]
+    previous_secret_expires_at: NotRequired[Any]
